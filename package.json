@@ -12,7 +12,15 @@
     "@playwright/test": "^1.58.2",
     "@types/node": "^25.4.0"
   },
-  "dependencies": {
-   
-  }
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0xdee/Playwright-with-Jenkins.git"
+  },
+  "bugs": {
+    "url": "https://github.com/0xdee/Playwright-with-Jenkins/issues"
+  },
+  "homepage": "https://github.com/0xdee/Playwright-with-Jenkins#readme"
 }
