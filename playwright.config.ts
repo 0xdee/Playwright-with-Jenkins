@@ -10,6 +10,7 @@ export default defineConfig({
     screenshot: 'only-on-failure',
     video: 'retain-on-failure',
     trace: 'on-first-retry',
+    headless: true
   },
   projects: [
     { name: 'chromium', use: { ...devices['Desktop Chrome'] } },
